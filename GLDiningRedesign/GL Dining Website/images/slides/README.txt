@@ -1,0 +1,1 @@
+Add slide-1.jpg through slide-5.jpg and their matching -640.jpg small-screen versions here. See the project README for details.
